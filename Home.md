@@ -8,4 +8,9 @@ Vytvořte webovou aplikaci pro správu denního menu restaurace, s možností p�
 K 22.4.2016 se na projektu podílí:
 Vojtěch Podhajský, Tomáš Jochec, Lucie Bartoňková
 
+###Rozdělení práce:
+* Vojtěch Podahajský - backend
+* Tomáš Jochec - webové rozhraní
+* Lucie Bartoňková - dokumentace, návrh XML schématu, XSD, XSLT
+
 GH pages: https://lameorc.github.io/pb138_RestaurantMenu/
