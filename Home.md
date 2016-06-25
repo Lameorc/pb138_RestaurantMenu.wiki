@@ -9,7 +9,7 @@ K 22.4.2016 se na projektu podílí:
 Vojtěch Podhajský, Tomáš Jochec, Lucie Bartoňková
 
 ###Rozdělení práce:
-* Vojtěch Podahajský - backend
+* Vojtěch Podhajský - backend
 * Tomáš Jochec - webové rozhraní
 * Lucie Bartoňková - dokumentace, návrh XML schématu, XSD, XSLT
 
