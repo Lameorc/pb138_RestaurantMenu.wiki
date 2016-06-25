@@ -11,6 +11,6 @@ Vojtěch Podhajský, Tomáš Jochec, Lucie Bartoňková
 ###Rozdělení práce:
 * Vojtěch Podhajský - backend
 * Tomáš Jochec - webové rozhraní
-* Lucie Bartoňková - dokumentace, návrh XML schématu, XSD, XSLT
+* Lucie Bartoňková - dokumentace, návrh XSD, XML, XSLT
 
 GH pages: https://lameorc.github.io/pb138_RestaurantMenu/
